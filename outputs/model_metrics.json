@@ -1,0 +1,14 @@
+{
+  "rows_used": 1200,
+  "training_rows": 960,
+  "testing_rows": 240,
+  "mae": 51.92,
+  "rmse": 106.99,
+  "r2": 0.9459,
+  "cleaning_report": {
+    "rows_before": 1225,
+    "duplicates_removed": 25,
+    "rows_after": 1200,
+    "missing_values_after": 0
+  }
+}
